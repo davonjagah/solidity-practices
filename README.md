@@ -1,5 +1,3 @@
-# solidity-practices
-# solidity-practices
-# solidity-practices
-# solidity-practices
-# solidity-practices
+# Solidity Practices
+
+This repository contains my Solidity learning journey and practice projects.
